@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>C S Tanmay | Computer Science Engineer</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-container-high": "#0b203d",
+                        "on-primary-container": "#003f33",
+                        "error-dim": "#d7383b",
+                        "surface-variant": "#102645",
+                        "tertiary-container": "#01cbff",
+                        "on-secondary-fixed": "#003270",
+                        "on-primary-fixed-variant": "#006452",
+                        "on-tertiary": "#00485d",
+                        "surface": "#010e24",
+                        "on-error": "#490006",
+                        "on-primary-fixed": "#004437",
+                        "background": "#010e24",
+                        "tertiary-fixed": "#01cbff",
+                        "on-tertiary-fixed-variant": "#00475c",
+                        "on-surface": "#dbe6ff",
+                        "on-secondary-fixed-variant": "#004da6",
+                        "on-error-container": "#ffa8a3",
+                        "secondary": "#679cff",
+                        "on-secondary-container": "#f7f7ff",
+                        "error-container": "#9f0519",
+                        "surface-container-lowest": "#000000",
+                        "on-secondary": "#001f4a",
+                        "on-primary": "#005949",
+                        "primary": "#58f5d1",
+                        "primary-dim": "#45e7c3",
+                        "surface-container-low": "#02132b",
+                        "surface-tint": "#58f5d1",
+                        "outline": "#687690",
+                        "tertiary-fixed-dim": "#00bced",
+                        "secondary-fixed-dim": "#a9c4ff",
+                        "secondary-dim": "#0070eb",
+                        "inverse-on-surface": "#48556e",
+                        "on-surface-variant": "#9eabc8",
+                        "inverse-surface": "#f9f9ff",
+                        "surface-bright": "#152c4e",
+                        "secondary-fixed": "#bed2ff",
+                        "tertiary": "#6cd6ff",
+                        "outline-variant": "#3b4861",
+                        "tertiary-dim": "#00bced",
+                        "surface-dim": "#010e24",
+                        "error": "#ff716c",
+                        "primary-fixed": "#58f5d1",
+                        "surface-container-highest": "#102645",
+                        "primary-container": "#1cd0ad",
+                        "on-tertiary-fixed": "#002733",
+                        "secondary-container": "#005bc1",
+                        "surface-container": "#061934",
+                        "on-background": "#dbe6ff",
+                        "primary-fixed-dim": "#45e7c3",
+                        "on-tertiary-container": "#003e50",
+                        "inverse-primary": "#006c58"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "fontFamily": {
+                        "headline": ["Space Grotesk"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            background-color: #010e24;
+            color: #dbe6ff;
+            scroll-behavior: smooth;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-card {
+            background: rgba(16, 38, 69, 0.4);
+            backdrop-filter: blur(24px);
+            border: 1px solid rgba(59, 72, 97, 0.15);
+        }
+        .hero-gradient {
+            background: radial-gradient(circle at 50% 50%, rgba(88, 245, 209, 0.08) 0%, rgba(1, 14, 36, 0) 70%);
+        }
+        .neon-glow:hover {
+            box-shadow: 0px 0px 20px rgba(88, 245, 209, 0.3);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-body selection:bg-primary/30 selection:text-primary">
+<!-- TopAppBar Shell -->
+<header class="fixed top-0 w-full z-50 bg-[#010e24]/60 backdrop-blur-3xl shadow-[0px_20px_40px_rgba(0,0,0,0.4)]">
+<nav class="flex justify-between items-center px-6 py-4 w-full max-w-7xl mx-auto">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[#58f5d1]" data-icon="terminal">terminal</span>
+<span class="text-xl font-bold tracking-tighter text-[#dbe6ff] font-headline">C S Tanmay</span>
+</div>
+<div class="hidden md:flex gap-8">
+<a class="text-[#58f5d1] border-b-2 border-[#58f5d1] pb-1 font-headline transition-colors duration-300" href="#home">Home</a>
+<a class="text-[#9eabc8] hover:text-[#58f5d1] transition-colors duration-300 font-headline" href="#skills">Skills</a>
+<a class="text-[#9eabc8] hover:text-[#58f5d1] transition-colors duration-300 font-headline" href="#projects">Projects</a>
+<a class="text-[#9eabc8] hover:text-[#58f5d1] transition-colors duration-300 font-headline" href="#contact">Contact</a>
+</div>
+<button class="material-symbols-outlined md:hidden text-[#9eabc8]" data-icon="menu">menu</button>
+</nav>
+</header>
+<main>
+<!-- Hero Section -->
+<section class="relative min-h-screen flex items-center justify-center pt-20 overflow-hidden hero-gradient" id="home">
+<div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+<div class="z-10">
+<p class="font-label text-primary tracking-widest uppercase mb-4 text-sm font-semibold">Engineer &amp; Developer</p>
+<h1 class="font-headline text-6xl md:text-8xl font-bold tracking-tight text-on-surface mb-6 leading-none">
+                        C S <span class="text-primary">Tanmay</span>
+</h1>
+<p class="text-xl md:text-2xl text-on-surface-variant mb-10 max-w-lg">
+                        Computer Science Engineer | Tech Enthusiast building high-performance digital ecosystems.
+                    </p>
+<div class="flex flex-wrap gap-4">
+<a class="px-8 py-4 bg-gradient-to-br from-primary to-primary-container text-on-primary-container font-bold rounded-lg neon-glow transition-all active:scale-95 flex items-center gap-2" href="#">
+                            Download Resume
+                            <span class="material-symbols-outlined text-lg" data-icon="download">download</span>
+</a>
+<a class="px-8 py-4 border border-outline-variant/30 text-on-surface font-bold rounded-lg hover:bg-primary/10 transition-all active:scale-95" href="#contact">
+                            Contact Me
+                        </a>
+</div>
+</div>
+<div class="relative hidden md:block">
+<div class="aspect-square glass-card rounded-full flex items-center justify-center p-8 border-primary/20 border">
+<img alt="Futuristic cyber security interface" class="rounded-full w-full h-full object-cover grayscale brightness-75 border-4 border-primary/10" data-alt="abstract close-up of a high-tech glowing circuit board with cyan light paths and metallic components in dark atmosphere" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCW2h2ZL79LWiPTZe3VIMsZPjX_hSD3TPqKTF4ljcAjTXPFAorbBq0s96PzSIqkQLY-GKQVU2aLUrSsuna0zHDfYlN-hLw0u2kZnfxGXVrEby3zPuAcsWPvyxlaN6L7kcB-b70JrNbqII7T2ACZna9WzNTEn8jV8cQcHouyGfo050X5u9YrS3f8bfZM1XkQGIWyGcd559ote3cg4ao7RbSg-IcF8loIOqa0oT7W4V1zEQe1fhnvr6WCNAAUFU9GDP3ZuEFRyMqtm8s"/>
+</div>
+</div>
+</div>
+</section>
+<!-- About Me / Stats -->
+<section class="py-32 bg-surface-container-low">
+<div class="max-w-7xl mx-auto px-6">
+<div class="grid lg:grid-cols-3 gap-16 items-center">
+<div class="lg:col-span-2">
+<h2 class="font-headline text-4xl font-bold mb-8 flex items-center gap-4">
+<span class="w-12 h-px bg-primary"></span>
+                            The Vision
+                        </h2>
+<p class="text-2xl text-on-surface-variant leading-relaxed">
+                            I am a Computer Science Engineering student passionate about building scalable web applications and mastering the intricacies of software design. My core expertise lies in <span class="text-primary font-bold">Python</span> and <span class="text-secondary font-bold">C++</span>, where I bridge the gap between complex logic and seamless user experiences.
+                        </p>
+</div>
+<div class="space-y-6">
+<div class="p-6 bg-surface-container rounded-xl border border-outline-variant/10">
+<h3 class="text-primary font-headline font-bold text-3xl mb-1">Davangere</h3>
+<p class="text-on-surface-variant text-sm tracking-widest uppercase">Location</p>
+</div>
+<div class="p-6 bg-surface-container rounded-xl border border-outline-variant/10">
+<h3 class="text-secondary font-headline font-bold text-3xl mb-1">3+ Projects</h3>
+<p class="text-on-surface-variant text-sm tracking-widest uppercase">CS Portfolio</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Services -->
+<section class="py-32 bg-surface" id="services">
+<div class="max-w-7xl mx-auto px-6">
+<div class="text-center mb-20">
+<h2 class="font-headline text-4xl font-bold mb-4">Core Competencies</h2>
+<div class="h-1.5 w-24 bg-primary mx-auto rounded-full"></div>
+</div>
+<div class="grid md:grid-cols-3 gap-8">
+<div class="glass-card p-10 rounded-xl hover:bg-surface-bright transition-all group">
+<span class="material-symbols-outlined text-4xl text-primary mb-6 block group-hover:scale-110 transition-transform" data-icon="web">web</span>
+<h3 class="text-xl font-bold font-headline mb-4">Web Development</h3>
+<p class="text-on-surface-variant leading-relaxed">Architecting responsive and dynamic front-end experiences with modern frameworks and pixel-perfect precision.</p>
+</div>
+<div class="glass-card p-10 rounded-xl hover:bg-surface-bright transition-all group">
+<span class="material-symbols-outlined text-4xl text-secondary mb-6 block group-hover:scale-110 transition-transform" data-icon="developer_mode">developer_mode</span>
+<h3 class="text-xl font-bold font-headline mb-4">Software Engineering</h3>
+<p class="text-on-surface-variant leading-relaxed">Developing robust back-end systems and standalone applications using Python and C++ for maximum efficiency.</p>
+</div>
+<div class="glass-card p-10 rounded-xl hover:bg-surface-bright transition-all group">
+<span class="material-symbols-outlined text-4xl text-tertiary mb-6 block group-hover:scale-110 transition-transform" data-icon="psychology">psychology</span>
+<h3 class="text-xl font-bold font-headline mb-4">Technical Problem Solving</h3>
+<p class="text-on-surface-variant leading-relaxed">Optimizing algorithms and solving complex computational challenges through structural logic and analytical thinking.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Skills Section -->
+<section class="py-32 bg-surface-container-lowest" id="skills">
+<div class="max-w-7xl mx-auto px-6">
+<div class="grid lg:grid-cols-2 gap-16 items-center">
+<div>
+<h2 class="font-headline text-5xl font-bold mb-8">Technical <span class="text-primary">Stack</span></h2>
+<p class="text-on-surface-variant mb-12 text-lg">My toolkit is built on the pillars of modern web technology and rigorous computational languages, enabling me to build everything from interfaces to algorithms.</p>
+<div class="flex flex-wrap gap-4">
+<span class="px-6 py-3 bg-surface-container-high text-primary font-bold rounded-full border border-primary/20">HTML</span>
+<span class="px-6 py-3 bg-surface-container-high text-primary font-bold rounded-full border border-primary/20">CSS</span>
+<span class="px-6 py-3 bg-surface-container-high text-primary font-bold rounded-full border border-primary/20">JS</span>
+<span class="px-6 py-3 bg-surface-container-high text-secondary font-bold rounded-full border border-secondary/20">C++</span>
+<span class="px-6 py-3 bg-surface-container-high text-secondary font-bold rounded-full border border-secondary/20">Python</span>
+</div>
+</div>
+<div class="relative">
+<!-- Code Snippet Visualization -->
+<div class="bg-black rounded-xl p-6 font-mono text-sm shadow-2xl border border-outline-variant/20">
+<div class="flex gap-2 mb-4">
+<div class="w-3 h-3 rounded-full bg-red-500/50"></div>
+<div class="w-3 h-3 rounded-full bg-yellow-500/50"></div>
+<div class="w-3 h-3 rounded-full bg-green-500/50"></div>
+</div>
+<div class="space-y-1">
+<p><span class="text-primary">class</span> <span class="text-tertiary">Developer</span> {</p>
+<p class="pl-4"><span class="text-secondary">constructor</span>() {</p>
+<p class="pl-8 text-on-surface-variant">this.name = <span class="text-tertiary">"C S Tanmay"</span>;</p>
+<p class="pl-8 text-on-surface-variant">this.passion = <span class="text-tertiary">"Scalable Apps"</span>;</p>
+<p class="pl-4">}</p>
+<p class="pl-4"><span class="text-secondary">build</span>() {</p>
+<p class="pl-8 text-on-surface-variant">return <span class="text-primary">this</span>.code.filter(bug =&gt; !bug);</p>
+<p class="pl-4">}</p>
+<p>}</p>
+</div>
+</div>
+<div class="absolute -bottom-6 -right-6 w-32 h-32 bg-primary/10 blur-3xl rounded-full"></div>
+</div>
+</div>
+</div>
+</section>
+<!-- Projects Bento Grid -->
+<section class="py-32 bg-surface" id="projects">
+<div class="max-w-7xl mx-auto px-6">
+<div class="flex justify-between items-end mb-16">
+<div>
+<h2 class="font-headline text-4xl font-bold mb-4">Recent Projects</h2>
+<p class="text-on-surface-variant">A curated selection of my engineering work.</p>
+</div>
+<a class="text-primary hover:underline font-bold flex items-center gap-2" href="https://github.com/POSID3N">
+                        View All on GitHub
+                        <span class="material-symbols-outlined" data-icon="open_in_new">open_in_new</span>
+</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-6 h-auto md:h-[600px]">
+<div class="md:col-span-8 group relative overflow-hidden rounded-xl border border-outline-variant/10 bg-surface-container-highest">
+<img alt="Algorithm visualization dashboard" class="w-full h-full object-cover opacity-40 group-hover:scale-105 transition-transform duration-700" data-alt="Modern desktop computer showing complex code and lines on a dark interface, ambient blue lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDUiHdQ4Dp65JHSLAhm2_0jWpDfdFXH3FTVBkmAmOUbEjyu2l4Q7HGSoZJ95okW97V5mh3cpTpdyTlXGbLDcuOYpH2DUG0sF8WSmVxeafTdNUhYry_RvS3MVQNNZC6sX4GyQA4rIAFlY69X9cmjXTo4DOPWKS-DtHO4Cq6yQhU07WO2n0URrWh9zcyU4ev0LbxvbdxeBUOnDiulSFxoKXiU3CB_ORUa7dU8sa99hcEfg9mpVYJixsNX_ngbtIARd-zfe1vsx2jOR4s"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface to-transparent p-10 flex flex-col justify-end">
+<span class="text-primary font-bold text-xs tracking-widest uppercase mb-2">Python • AI</span>
+<h3 class="text-3xl font-headline font-bold mb-4">Neural Network Visualizer</h3>
+<p class="text-on-surface-variant max-w-md">An interactive platform for visualizing weight adjustments in multi-layer perceptrons during training phases.</p>
+</div>
+</div>
+<div class="md:col-span-4 group relative overflow-hidden rounded-xl border border-outline-variant/10 bg-surface-container-highest">
+<img alt="Cryptocurrency dashboard mobile app" class="w-full h-full object-cover opacity-40 group-hover:scale-105 transition-transform duration-700" data-alt="Sleek mobile app interface showing financial charts and crypto prices in neon colors on a black screen" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDaxqG2JJq0bkomPiiYL3hoWcjamz2EUjbhrrKrrDOwU3-x3B4i94HZKJNWLE-O9sL53-bq2JEbYkEjb3WPuI6JMtxJErJ2aiST99yS5z6khuYfUm_hGPWxVq4LyoJBlZv5B5nra0_tDsu6cwfeQyK3Z25QGP3k3b4cS-BXszj5xOgH--OwPTltO0aTUWaBGJQXwAVLRY5RzBE-ZTeTnW8KZKVaIyGvcmG2pi190RZzmf6lDix2S03GPq4MLW3aIHSTjFcW9z3ydBQ"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface to-transparent p-10 flex flex-col justify-end">
+<span class="text-secondary font-bold text-xs tracking-widest uppercase mb-2">C++ • CLI</span>
+<h3 class="text-2xl font-headline font-bold mb-4">Stock Engine</h3>
+<p class="text-on-surface-variant">High-frequency trading simulator built with C++ for low-latency market order execution modeling.</p>
+</div>
+</div>
+<div class="md:col-span-4 group relative overflow-hidden rounded-xl border border-outline-variant/10 bg-surface-container-highest">
+<img alt="Professional web portfolio" class="w-full h-full object-cover opacity-40 group-hover:scale-105 transition-transform duration-700" data-alt="Minimalist laptop on a wooden desk showing a clean web portfolio with high contrast typography" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCNVwAcncK3CtBeJ-4PSgW-WoGJPp4JRXZsKArwyKXaWVvAWIwNVPrxw8hSwn8OLrPzCYRtyLSDZwW0X-jI6utZTLiuxz4mGSLWtMznZALnKRRvDNNCFz3ebA7wYmPB_vwNiUalkegVeQLKr7qsr2JvFXBABTt74Bh1FOdKOK6cj92ch-sj3cKXztA4kpl26WmHj8hhBwnLdjCC4z4IPZG6Oy9uvJRX5gjc6oYfxCBzQTcQ1mxhBVyEny1FACbzo7DxPwHwBOnJeGE"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface to-transparent p-8 flex flex-col justify-end">
+<span class="text-tertiary font-bold text-xs tracking-widest uppercase mb-2">HTML • CSS • JS</span>
+<h3 class="text-2xl font-headline font-bold mb-4">Portfolio OS</h3>
+<p class="text-on-surface-variant">A desktop-inspired web portfolio with terminal interaction and system-like navigation.</p>
+</div>
+</div>
+<div class="md:col-span-8 group relative overflow-hidden rounded-xl border border-outline-variant/10 bg-surface-container-highest">
+<img alt="Distributed system map" class="w-full h-full object-cover opacity-40 group-hover:scale-105 transition-transform duration-700" data-alt="Global network map with points of light connected by blue and purple lines on a dark globe" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBKHn9AjTovvGg74LQUgpkaXRezc4LlkWL9rLoyKpxQY-SpfDnufKN_FYlBtGMlTu_m1qhTD8-rRoE3v869vBUBjBI9Tc4hAT3mWYaVpRhxOVYWH4Iz_GCT_N-R2DAHjiuIwxJv2Bc-gbCsZE1fkbR_uXSA_2qWXadJeZdvz7CBWHl_3yxEjXXH7yY39a3L8tezbrUZtsYVi9LcXFSvbyNSVbdqLPZIrgmSs_r9dtsxoc6uh4HsvkY927AsIgrUGF1Td3EPXdzyHiI"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface to-transparent p-10 flex flex-col justify-end">
+<span class="text-primary font-bold text-xs tracking-widest uppercase mb-2">Python • Web</span>
+<h3 class="text-3xl font-headline font-bold mb-4">Scalable API Gateway</h3>
+<p class="text-on-surface-variant max-w-md">Dynamic routing and rate-limiting service built to handle high-concurrency traffic for microservices.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Contact Section -->
+<section class="py-32 bg-surface-container-low" id="contact">
+<div class="max-w-7xl mx-auto px-6">
+<div class="grid lg:grid-cols-2 gap-24">
+<div>
+<h2 class="font-headline text-5xl font-bold mb-8">Let's <span class="text-primary">Connect</span></h2>
+<p class="text-on-surface-variant text-lg mb-12">I'm always open to discussing technical projects, opportunities, or collaborating on innovative software solutions.</p>
+<div class="space-y-8">
+<div class="flex items-center gap-6 group">
+<div class="w-14 h-14 bg-primary/10 flex items-center justify-center rounded-lg border border-primary/20 group-hover:bg-primary group-hover:text-surface transition-colors">
+<span class="material-symbols-outlined">mail</span>
+</div>
+<div>
+<p class="text-sm uppercase tracking-widest text-outline">Email Me</p>
+<p class="text-xl font-bold">fruitmango1123@gmail.com</p>
+</div>
+</div>
+<div class="flex items-center gap-6 group">
+<div class="w-14 h-14 bg-secondary/10 flex items-center justify-center rounded-lg border border-secondary/20 group-hover:bg-secondary group-hover:text-surface transition-colors">
+<span class="material-symbols-outlined">call</span>
+</div>
+<div>
+<p class="text-sm uppercase tracking-widest text-outline">Call Me</p>
+<p class="text-xl font-bold">+91 9902202575</p>
+</div>
+</div>
+<div class="flex items-center gap-6 group">
+<div class="w-14 h-14 bg-tertiary/10 flex items-center justify-center rounded-lg border border-tertiary/20 group-hover:bg-tertiary group-hover:text-surface transition-colors">
+<span class="material-symbols-outlined">location_on</span>
+</div>
+<div>
+<p class="text-sm uppercase tracking-widest text-outline">Visit Me</p>
+<p class="text-xl font-bold">Davangere, Karnataka</p>
+</div>
+</div>
+</div>
+</div>
+<div class="bg-surface p-10 rounded-2xl border border-outline-variant/15 shadow-2xl">
+<form class="space-y-6">
+<div class="space-y-2">
+<label class="text-sm text-outline uppercase tracking-widest font-bold">Your Name</label>
+<input class="w-full bg-surface-container-lowest border-none focus:ring-1 focus:ring-primary rounded-lg p-4 text-on-surface" placeholder="John Doe" type="text"/>
+</div>
+<div class="space-y-2">
+<label class="text-sm text-outline uppercase tracking-widest font-bold">Email Address</label>
+<input class="w-full bg-surface-container-lowest border-none focus:ring-1 focus:ring-primary rounded-lg p-4 text-on-surface" placeholder="john@example.com" type="email"/>
+</div>
+<div class="space-y-2">
+<label class="text-sm text-outline uppercase tracking-widest font-bold">Message</label>
+<textarea class="w-full bg-surface-container-lowest border-none focus:ring-1 focus:ring-primary rounded-lg p-4 text-on-surface" placeholder="How can I help you?" rows="4"></textarea>
+</div>
+<button class="w-full py-5 bg-primary text-on-primary-container font-bold rounded-lg neon-glow transition-all active:scale-95 flex justify-center items-center gap-2" type="submit">
+                                Send Message
+                                <span class="material-symbols-outlined">send</span>
+</button>
+</form>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer Shell -->
+<footer class="w-full py-12 bg-[#010e24] border-t border-[#3b4861]/15">
+<div class="flex flex-col md:flex-row justify-between items-center px-8 max-w-7xl mx-auto gap-6">
+<div class="text-center md:text-left">
+<p class="font-['Space_Grotesk'] font-bold text-[#dbe6ff] text-xl mb-1">C S Tanmay</p>
+<p class="font-['Inter'] text-sm text-[#9eabc8]">© 2024 C S Tanmay | Built with Neon Precision</p>
+</div>
+<div class="flex gap-8">
+<a class="text-[#687690] hover:text-[#58f5d1] transition-colors font-label uppercase tracking-widest text-xs font-bold" href="https://github.com/POSID3N">GitHub</a>
+<a class="text-[#687690] hover:text-[#58f5d1] transition-colors font-label uppercase tracking-widest text-xs font-bold" href="#">LinkedIn</a>
+<a class="text-[#687690] hover:text-[#58f5d1] transition-colors font-label uppercase tracking-widest text-xs font-bold" href="#">Twitter</a>
+</div>
+</div>
+</footer>
+<!-- BottomNavBar Mobile Only -->
+<nav class="fixed bottom-0 w-full flex justify-around p-3 md:hidden bg-[#102645]/60 backdrop-blur-xl z-50 rounded-t-xl shadow-[0_-10px_30px_rgba(88,245,209,0.05)]">
+<a class="flex flex-col items-center justify-center text-[#58f5d1] bg-[#58f5d1]/10 rounded-xl px-3 py-1 active:scale-90 transition-all" href="#home">
+<span class="material-symbols-outlined" data-icon="home">home</span>
+<span class="font-['Inter'] text-[10px] uppercase tracking-widest mt-1">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#9eabc8] hover:bg-[#58f5d1]/5 active:scale-90 transition-all" href="#skills">
+<span class="material-symbols-outlined" data-icon="code">code</span>
+<span class="font-['Inter'] text-[10px] uppercase tracking-widest mt-1">Skills</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#9eabc8] hover:bg-[#58f5d1]/5 active:scale-90 transition-all" href="#projects">
+<span class="material-symbols-outlined" data-icon="terminal">terminal</span>
+<span class="font-['Inter'] text-[10px] uppercase tracking-widest mt-1">Projects</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#9eabc8] hover:bg-[#58f5d1]/5 active:scale-90 transition-all" href="#contact">
+<span class="material-symbols-outlined" data-icon="mail">mail</span>
+<span class="font-['Inter'] text-[10px] uppercase tracking-widest mt-1">Contact</span>
+</a>
+</nav>
+</body></html>
